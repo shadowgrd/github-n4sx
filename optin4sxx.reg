@@ -1,0 +1,120 @@
+Windows Registry Editor Version 5.00
+
+; =========================================================
+; 💀 GOD MODE REGISTRY TWEAKS
+; 👑 Created By: n4sxx
+; 🚀 EXTREME FPS + ZERO INPUT LAG + MAX POWER
+; =========================================================
+
+
+; ================================
+; 🚀 MEMORY & SYSTEM BOOST
+; ================================
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management]
+"DisablePagingExecutive"=dword:00000001
+"LargeSystemCache"=dword:00000001
+"SecondLevelDataCache"=dword:00000400
+"ClearPageFileAtShutdown"=dword:00000000
+
+
+; ================================
+; ⚡ CPU EXTREME PRIORITY
+; ================================
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\PriorityControl]
+"Win32PrioritySeparation"=dword:00000038
+
+
+; ================================
+; 🎮 GAME SYSTEM BOOST
+; ================================
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile]
+"SystemResponsiveness"=dword:00000000
+"NetworkThrottlingIndex"=dword:ffffffff
+
+
+; ================================
+; 🎮 GPU GOD MODE PRIORITY
+; ================================
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile\Tasks\Games]
+"GPU Priority"=dword:00000008
+"Priority"=dword:00000006
+"Clock Rate"=dword:00002710
+"Scheduling Category"="High"
+"SFIO Priority"="High"
+
+
+; ================================
+; 🖱️ ZERO INPUT LAG (MOUSE)
+; ================================
+[HKEY_CURRENT_USER\Control Panel\Mouse]
+"MouseSpeed"="0"
+"MouseThreshold1"="0"
+"MouseThreshold2"="0"
+"MouseSensitivity"="10"
+
+
+; ================================
+; ⌨️ KEYBOARD RESPONSE BOOST
+; ================================
+[HKEY_CURRENT_USER\Control Panel\Keyboard]
+"KeyboardDelay"="0"
+"KeyboardSpeed"="31"
+
+
+; ================================
+; 🌐 EXTREME NETWORK BOOST
+; ================================
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters]
+"TcpNoDelay"=dword:00000001
+"TcpAckFrequency"=dword:00000001
+"TCPDelAckTicks"=dword:00000000
+"DefaultTTL"=dword:00000040
+"EnablePMTUDiscovery"=dword:00000001
+
+
+; ================================
+; 💻 UI ZERO DELAY
+; ================================
+[HKEY_CURRENT_USER\Control Panel\Desktop]
+"MenuShowDelay"="0"
+"WaitToKillAppTimeout"="1000"
+"HungAppTimeout"="1000"
+
+
+; ================================
+; 🚫 DISABLE WINDOWS BLOAT
+; ================================
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\SysMain]
+"Start"=dword:00000004
+
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\DiagTrack]
+"Start"=dword:00000004
+
+
+; ================================
+; 🎮 DISABLE GAME DVR (FPS BOOST)
+; ================================
+[HKEY_CURRENT_USER\System\GameConfigStore]
+"GameDVR_Enabled"=dword:00000000
+"GameDVR_FSEBehaviorMode"=dword:00000002
+
+
+; ================================
+; ⚡ STORAGE BOOST
+; ================================
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem]
+"NtfsDisableLastAccessUpdate"=dword:00000001
+"NtfsMemoryUsage"=dword:00000002
+
+
+; ================================
+; 🔥 POWER THROTTLING OFF
+; ================================
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Power\PowerThrottling]
+"PowerThrottlingOff"=dword:00000001
+
+
+; =========================================================
+; 💀 FINAL BOOST - n4sxx SIGNATURE
+; 🚀 RESTART REQUIRED
+; =========================================================
