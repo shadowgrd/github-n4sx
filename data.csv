@@ -1,0 +1,18 @@
+ID,FirstName,LastName,Company,JobTitle,Location,Website,OwnerID
+1,Mark,Fernandes,Hydro Ottawa,Chief Information & Technology Officer (CIO),"Ottawa, ON, Canada",http://www.hydroottawa.com,adam0
+2,Mark,McArdle,eSentire,Chief Technology Officer,"Kitchener, ON, Canada",http://www.esentire.com,adam0
+4,Mark,Kaminski,Environics Analytics,CTO,"Toronto, ON, Canada",http://www.environicsanalytics.ca,adam0
+5,Mark,Vanderveen,BlackBerry,IT Systems Architect,"Kitchener, ON, Canada",http://www.blackberry.com,adam0
+15,Mark,Borins,MMB Networks,Chief Technology Officer (CTO),"Toronto, ON, Canada",http://www.mmbnetworks.com,adam0
+24,Mark,Shorrocks,Bell,"Director, IT Program Management, DevOps & Quality","Toronto, ON, Canada",http://www.bell.ca,adam0
+47,Rohan,Menon,Boeing,Manager - Information Technology,"Bengaluru, KA, India",http://www.boeing.com,adam20
+49,Udayan,Vyas,Chevron,Global Technology Advisor,"Houston, TX, United States",http://www.chevron.com,adam20
+54,Monika,Panpaliya,Boeing,"Senior Director, IT International","Bengaluru, KA, India",http://www.boeing.com,adam20
+60,Andrew,Schmitt,Pfizer,"Director - Client Partner, Business Technology","New York, NY, United States",http://www.pfizer.com,adam30
+68,Uwe,Schneider,Procter & Gamble,Technology Associate Director,"Cincinnati, OH, United States",http://www.pg.com,adam30
+82,Laurent,Ragot,PwC,"Partner, IT Strategy Practice Leader","Paris, IDF, France",http://www.pwc.com,adam30
+148,Guy,Peri,Procter & Gamble,"Vice President, Chief Data Officer, Information Technology","Cincinnati, OH, United States",http://www.pg.com,adam30
+149,Denis,Morais,ShipConstructor Software Inc.,CTO (Chief Technology Officer),British Columbia Kanada,,adam5
+159,David,Silver,Google,"Robotics Researcher/Tech Lead, Self-Driving Cars","San Francisco, CA, United States",http://www.google.com,adam5
+160,Dan,Kaufman,Google,Head of Advanced Technology and Products,"Redwood City, CA, United States",http://www.google.com,adam5
+
